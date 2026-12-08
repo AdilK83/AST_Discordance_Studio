@@ -1,4 +1,5 @@
 # EUCAST vs. CLSI AST Discordance & Pitfall Resolution Studio
+**[🚀 Launch Live Studio](https://adilk83.github.io/AST_Discordance_Studio/)**
 
 An interactive, zero-build-step clinical microbiology decision-support web application designed to help clinicians navigate breakpoint discordance, susceptible-only criteria, resistance mechanisms, and antimicrobial susceptibility testing (AST) pitfalls across **EUCAST**, **CLSI**, **IDSA AMR Guidance**, and **ICMR AMRSN** reference frameworks.
 
